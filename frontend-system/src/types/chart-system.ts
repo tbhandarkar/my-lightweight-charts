@@ -1,4 +1,4 @@
-import { CandlestickData, DeepPartial, IChartApi, ISeriesApi, Time } from 'lightweight-charts';
+import { CandlestickData, IChartApi, ISeriesApi, Time } from 'lightweight-charts';
 
 export type MarketRegime = 'risk-on' | 'risk-off' | 'neutral';
 
@@ -53,7 +53,7 @@ export interface ChartSystemOptions {
 	readonly symbol: string;
 	readonly showVolume: boolean;
 	readonly showWatermark: boolean;
-	readonly chartOptions?: DeepPartial<Parameters<IChartApi['applyOptions']>[0]>;
+	readonly chartOptions?: Parameters<IChartApi['applyOptions']>[0];
 }
 
 export interface DerivedMetric {

@@ -11,7 +11,7 @@ interface ChartToolbarProps {
 	readonly onShowWatermarkChange: (value: boolean) => void;
 }
 
-export function ChartToolbar(props: ChartToolbarProps): JSX.Element {
+export function ChartToolbar(props: ChartToolbarProps) {
 	return (
 		<div className="flex flex-wrap items-center gap-3 rounded-3xl border border-white/10 bg-white/[0.06] p-2 shadow-lg shadow-slate-950/20 backdrop-blur">
 			<button

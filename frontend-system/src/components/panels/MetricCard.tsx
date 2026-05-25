@@ -8,7 +8,7 @@ const toneClassName = {
 	neutral: 'text-sky-300 bg-sky-400/10 border-sky-300/20',
 };
 
-export function MetricCard({ metric }: { readonly metric: DerivedMetric }): JSX.Element {
+export function MetricCard({ metric }: { readonly metric: DerivedMetric }) {
 	const Icon = metric.tone === 'positive' ? ArrowUpRight : metric.tone === 'negative' ? ArrowDownRight : ArrowRight;
 	return (
 		<article className="rounded-3xl border border-white/10 bg-white/[0.06] p-5 shadow-xl shadow-slate-950/20 backdrop-blur">

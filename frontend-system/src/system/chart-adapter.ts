@@ -85,7 +85,7 @@ export function createChartSystem(container: HTMLElement, snapshot: MarketSnapsh
 		autoSize: true,
 		height: 520,
 		localization: {
-			priceFormatter: price => `$${price.toFixed(2)}`,
+			priceFormatter: (price: number) => `$${price.toFixed(2)}`,
 		},
 	});
 	const priceSeries = chart.addSeries(CandlestickSeries, {

@@ -9,7 +9,7 @@ import { deriveMetrics, marketSnapshot } from './data/sample-market';
 import { auroraDarkTheme, paperLightTheme } from './system/themes';
 import { ChartSystemOptions, ChartTheme } from './types/chart-system';
 
-export function App(): JSX.Element {
+export function App() {
 	const [themeId, setThemeId] = useState<ChartTheme['id']>('aurora-dark');
 	const [showVolume, setShowVolume] = useState(true);
 	const [showWatermark, setShowWatermark] = useState(true);

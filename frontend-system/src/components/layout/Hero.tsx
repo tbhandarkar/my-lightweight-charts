@@ -12,7 +12,7 @@ interface HeroProps {
 	readonly onShowWatermarkChange: (value: boolean) => void;
 }
 
-export function Hero(props: HeroProps): JSX.Element {
+export function Hero(props: HeroProps) {
 	return (
 		<header className="mb-8 grid gap-6 lg:grid-cols-[1fr_auto] lg:items-end">
 			<div>

@@ -9,7 +9,7 @@ interface ChartCanvasProps {
 	readonly options: ChartSystemOptions;
 }
 
-export function ChartCanvas({ snapshot, options }: ChartCanvasProps): JSX.Element {
+export function ChartCanvas({ snapshot, options }: ChartCanvasProps) {
 	const containerRef = useRef<HTMLDivElement | null>(null);
 	const plugins = useMemo<readonly ChartPlugin[]>(() => options.showWatermark ? [sessionWatermarkPlugin] : [], [options.showWatermark]);
 	useChartSystem(containerRef, snapshot, options, plugins);

@@ -18,7 +18,7 @@ const items = [
 	},
 ];
 
-export function SystemPanel(): JSX.Element {
+export function SystemPanel() {
 	return (
 		<aside className="rounded-[2rem] border border-white/10 bg-slate-950/60 p-6 shadow-2xl shadow-slate-950/30 backdrop-blur">
 			<div className="mb-6 flex items-center gap-3">
